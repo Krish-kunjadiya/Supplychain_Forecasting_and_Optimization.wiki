@@ -143,4 +143,4 @@ XGB_FEATURES  = registry['xgboost_features']
 
 *[← API Usage](API_Usage)*
 |
-*[→ Setup & Installation](Setup_&_Installation)*
+*[→ Setup & Installation](Setup_and_Installation)*
