@@ -23,16 +23,16 @@
 
 | Page | Description |
 |---|---|
-| [[Project Overview]] | Problem statement, architecture, goals |
-| [[Dataset]] | All 15 columns explained with types and roles |
-| [[Notebook Pipeline]] | Step-by-step breakdown of all 8 notebooks |
-| [[Feature Engineering]] | All ~66 features — lag, rolling, cyclic, interaction |
-| [[Models]] | LSTM architecture, XGBoost tuning, hybrid strategies |
-| [[Inventory Optimization]] | Safety Stock, ROP, EOQ formulas and simulation |
-| [[API Usage]] | FastAPI endpoints, request/response examples |
-| [[File Reference]] | All 35 output files explained |
-| [[Setup & Installation]] | How to run the project locally |
-| [[FAQ]] | Common errors and fixes |
+| [Project Overview](Project_Overview) | Problem statement, architecture, goals |
+| [Dataset](Dataset) | All 15 columns explained with types and roles |
+| [Notebook Pipeline](Notebook_Pipeline) | Step-by-step breakdown of all 8 notebooks |
+| [Feature Engineering](Feature_Engineering) | All ~66 features — lag, rolling, cyclic, interaction |
+| [Models](Models) | LSTM architecture, XGBoost tuning, hybrid strategies |
+| [Inventory Optimization](Inventory_Optimization) | Safety Stock, ROP, EOQ formulas and simulation |
+| [API Usage](API_Usage) | FastAPI endpoints, request/response examples |
+| [File Reference](File_Reference) | All 35 output files explained |
+| [Setup & Installation](Setup_and_Installation) | How to run the project locally |
+| [FAQ](FAQ) | Common errors and fixes |
 
 ---
 
