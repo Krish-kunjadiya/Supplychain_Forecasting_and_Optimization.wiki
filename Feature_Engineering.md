@@ -162,4 +162,6 @@ Always load features from this file — never hardcode them.
 
 ---
 
-*[[← Back to Home]]* | *[[→ Models]]*
+*[← Back to Home](Home)*
+|
+*[→ Models](Models)*
