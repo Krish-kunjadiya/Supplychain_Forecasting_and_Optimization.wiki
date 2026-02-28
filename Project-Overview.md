@@ -94,4 +94,5 @@ This project also covers Software Engineering estimation:
 
 ---
 
-*[[← Back to Home]]*
+
+*[<-Back to Home](Home)*
