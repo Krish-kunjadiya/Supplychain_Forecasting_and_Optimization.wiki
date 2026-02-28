@@ -125,4 +125,6 @@ From **Notebook 02 EDA**:
 
 ---
 
-*[[← Back to Home]]* | *[[→ Feature Engineering]]*
+*[← Back to Home](Home)*
+|
+*[→ Feature Engineering](FeatureEngineering)*
