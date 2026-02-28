@@ -239,4 +239,6 @@ pytest tests/ --cov=app --cov-report=term-missing
 
 ---
 
-*[[← Inventory Optimization]]* | *[[→ File Reference]]*
+*[← Inventory Optimization](Inventory_Optimization)*
+|
+*[→ File Reference](File_Reference)*
