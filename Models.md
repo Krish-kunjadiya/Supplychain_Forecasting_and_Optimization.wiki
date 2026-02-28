@@ -238,4 +238,4 @@ All 7 models ranked by each metric. Best overall = lowest average rank across MA
 
 ---
 
-*[[← Feature Engineering]]* | *[[→ Inventory Optimization]]*
+*[← Feature Engineering](Feature_Engineering)* | *[→ Inventory Optimization](Inventory_Optimization)*
