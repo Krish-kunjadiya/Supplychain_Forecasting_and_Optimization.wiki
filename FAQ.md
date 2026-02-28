@@ -186,4 +186,6 @@ Open an issue on GitHub with:
 
 ---
 
-*[[← Setup & Installation]]* | *[[→ Home]]*
+*[← Setup & Installation](Setup_&_Installation)*
+|
+*[→ Home](Home)*
