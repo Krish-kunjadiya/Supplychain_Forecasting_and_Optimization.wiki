@@ -141,7 +141,7 @@ If you get `MemoryError` during sequence building, apply the float32 + tf.data g
 **Inputs:** `hybrid_predictions.csv` + `supply_chain_validated.csv`
 **Outputs:** `inventory_policy.csv`, `simulation_results.csv`, `policy_comparison.csv`, `business_value.json`
 
-*Coming soon — see [[Inventory Optimization]] page*
+*Coming soon — see [Inventory Optimization](Inventory Optimization) page*
 
 ---
 
@@ -163,4 +163,4 @@ If you get `MemoryError` during sequence building, apply the float32 + tf.data g
 
 ---
 
-*[[← Back to Home]]* | *[[→ Feature Engineering]]*
+*[← Back to Home](Home)* | *[→ Feature Engineering](Feature_Engineering)*
