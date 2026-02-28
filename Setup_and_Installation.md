@@ -166,4 +166,4 @@ if gpus:
 
 ---
 
-*[[← File Reference]]* | *[[→ FAQ]]*
+*[← File Reference](File_Reference)* | *[→ FAQ](FAQ)*
