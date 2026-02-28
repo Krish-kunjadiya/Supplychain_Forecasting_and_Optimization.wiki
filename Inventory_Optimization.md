@@ -187,4 +187,6 @@ The current system uses rule-based formulas. The planned next step is a **Reinfo
 
 ---
 
-*[[← Models]]* | *[[→ API Usage]]*
+*[← Models](Models)*
+|
+*[→ API Usage](API_Usage)*
